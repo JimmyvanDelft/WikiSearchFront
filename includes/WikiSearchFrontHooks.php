@@ -68,8 +68,7 @@ class WikiSearchFrontHooks {
 		if ( $mainConfig->has( 'WikiSearchEnableSavedSearches' ) &&
 			$mainConfig->get( 'WikiSearchEnableSavedSearches' )
 		) {
-			$frontendConfig['savedSearchesUrl'] =
-				\SpecialPage::getTitleFor( 'WikiSearchSavedSearches' )->getLocalURL();
+			$frontendConfig['savedSearchesEnabled'] = true;
 		}
 
 		if ( method_exists( \ParserOutput::class, 'setJsConfigVar' ) ) {

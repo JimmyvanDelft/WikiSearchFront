@@ -23,5 +23,5 @@ See  [LICENSE](https://gitlab.wikibase.nl/community/wssearchfront/-/blob/master/
 ### Saved searches
 
 With the companion WikiSearch saved-search feature enabled, signed-in users
-can save searches and open their personal search history beneath the search bar.
+can save searches with a search term beneath the search bar.
 WikiSearch provides storage, access control, and optional Echo alerts.

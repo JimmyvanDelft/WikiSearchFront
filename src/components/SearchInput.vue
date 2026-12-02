@@ -43,8 +43,9 @@
       </wikisearch-tooltip>
     </div>
     <saved-search-actions
-      v-if="savedSearchesUrl"
-      :history-url="savedSearchesUrl"
+      v-if="savedSearchesEnabled"
+      :term="term"
+      @search="search"
     />
   </div>
 </template>
@@ -72,11 +73,11 @@ export default {
     };
   },
   computed: {
-    savedSearchesUrl() {
+    savedSearchesEnabled() {
       // eslint-disable-next-line no-undef
-      const { savedSearchesUrl } = mw.config.values.WikiSearchFront;
+      const { savedSearchesEnabled } = mw.config.values.WikiSearchFront;
       // eslint-disable-next-line no-undef
-      return savedSearchesUrl && !mw.user.isAnon() ? savedSearchesUrl : null;
+      return savedSearchesEnabled && !mw.user.isAnon();
     },
     hasInfo() {
       // eslint-disable-next-line no-undef

@@ -1,29 +1,24 @@
 <template>
-  <div class="d-flex flex-wrap align-items-center mt-2">
-    <button
-      type="button"
-      class="btn btn-sm btn-outline-primary mr-2 mb-1"
-      :disabled="!query || saving"
-      @click="saveCurrent"
-    >
-      {{ $i18n('wikisearch-saved-queries-save').text() }}
-    </button>
-    <a
-      :href="historyUrl"
-      class="btn btn-sm btn-link mb-1"
-    >
-      {{ $i18n('wikisearchsavedsearches').text() }}
-    </a>
-  </div>
+  <wikisearch-button
+    v-if="term.trim()"
+    class="mt-2"
+    :label="$i18n('wikisearch-saved-queries-save')"
+    type="progressive"
+    :disabled="saving"
+    :aria-disabled="saving"
+    @click="saveCurrent"
+  />
 </template>
 
 <script>
 /* global mw */
+import WikisearchButton from './Button.vue';
 
 export default {
   name: 'SavedSearchActions',
+  components: { WikisearchButton },
   props: {
-    historyUrl: {
+    term: {
       type: String,
       required: true,
     },
@@ -80,6 +75,18 @@ export default {
       });
     },
     saveCurrent() {
+      const term = this.term.trim();
+      if (!term || this.saving) {
+        return;
+      }
+
+      if (this.query?.displayterm.trim() !== term) {
+        this.$emit('search');
+      }
+      if (!this.query || !this.query.term) {
+        return;
+      }
+
       this.saving = true;
       this.save(this.query, true).then(() => {
         mw.notify(this.$i18n('wikisearch-saved-queries-confirm').text(), { type: 'success' });
