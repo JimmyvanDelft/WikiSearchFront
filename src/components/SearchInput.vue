@@ -1,49 +1,56 @@
 <template>
-  <div
-    class="wikisearch-search wikisearch--has-button"
-    aria-disabled="false"
-    role="search"
-  >
-    <div class="wikisearch-search__wrapper">
-      <div
-        :ref="'syntax'"
-        class="wikisearch-syntax"
-        v-html="highlightedTerm"
-      />
-      <wikisearch-input
-        v-model="term"
-        :pending="$store.state.loading"
-        :clearable="true"
-        :start-icon="'search'"
-        :placeholder="$i18n('search')"
-        @input="onInput"
-        @enter="search"
-        @scroll="syncScroll"
-        @clear="clearTerm"
-      />
-    </div>
-    <wikisearch-button
-      :label="$i18n('search')"
-      :type="'progressive'"
-      @click="search"
-    />
-    <wikisearch-tooltip v-if="hasInfo">
-      <template #slot>
+  <div class="wikisearch-search-panel">
+    <div
+      class="wikisearch-search wikisearch--has-button"
+      aria-disabled="false"
+      role="search"
+    >
+      <div class="wikisearch-search__wrapper">
         <div
-          v-html="highlightedInfo"
+          :ref="'syntax'"
+          class="wikisearch-syntax"
+          v-html="highlightedTerm"
         />
-      </template>
-      <template #button>
-        <wikisearch-button
-          :icon="'info'"
-          :type="'icon'"
+        <wikisearch-input
+          v-model="term"
+          :pending="$store.state.loading"
+          :clearable="true"
+          :start-icon="'search'"
+          :placeholder="$i18n('search')"
+          @input="onInput"
+          @enter="search"
+          @scroll="syncScroll"
+          @clear="clearTerm"
         />
-      </template>
-    </wikisearch-tooltip>
+      </div>
+      <wikisearch-button
+        :label="$i18n('search')"
+        :type="'progressive'"
+        @click="search"
+      />
+      <wikisearch-tooltip v-if="hasInfo">
+        <template #slot>
+          <div
+            v-html="highlightedInfo"
+          />
+        </template>
+        <template #button>
+          <wikisearch-button
+            :icon="'info'"
+            :type="'icon'"
+          />
+        </template>
+      </wikisearch-tooltip>
+    </div>
+    <saved-search-actions
+      v-if="savedSearchesUrl"
+      :history-url="savedSearchesUrl"
+    />
   </div>
 </template>
 
 <script>
+import SavedSearchActions from './SavedSearchActions.vue';
 import WikisearchInput from './Input.vue';
 import WikisearchButton from './Button.vue';
 import WikisearchTooltip from './Tooltip.vue';
@@ -52,6 +59,7 @@ import { sanitize } from '../utilities/stringUtils';
 export default {
   name: 'SearchInput',
   components: {
+    SavedSearchActions,
     WikisearchInput,
     WikisearchButton,
     WikisearchTooltip,
@@ -64,6 +72,12 @@ export default {
     };
   },
   computed: {
+    savedSearchesUrl() {
+      // eslint-disable-next-line no-undef
+      const { savedSearchesUrl } = mw.config.values.WikiSearchFront;
+      // eslint-disable-next-line no-undef
+      return savedSearchesUrl && !mw.user.isAnon() ? savedSearchesUrl : null;
+    },
     hasInfo() {
       // eslint-disable-next-line no-undef
       return mw.config.values.WikiSearchFront.config.settings.info;
@@ -130,8 +144,11 @@ export default {
 </script>
 
 <style>
-.wikisearch-search {
+.wikisearch-search-panel {
   grid-area: search;
+}
+
+.wikisearch-search {
   display: flex;
   vertical-align: middle;
   box-sizing: border-box;

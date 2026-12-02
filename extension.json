@@ -21,7 +21,8 @@
     "ext.WikiSearchFront.module": {
       "dependencies": [
         "ext.WikiSearchFront.dependecies",
-        "moment"
+        "moment",
+        "mediawiki.api"
       ],
       "scripts": [
         "../dist/wikisearchfront.umd.min.js",
@@ -43,7 +44,11 @@
         "wikisearchfront-true",
         "wikisearchfront-all",
         "wikisearchfront-page",
-        "wikisearchfront-info"
+        "wikisearchfront-info",
+        "wikisearchsavedsearches",
+        "wikisearch-saved-queries-save",
+        "wikisearch-saved-queries-confirm",
+        "wikisearch-saved-queries-error"
       ],
       "styles": [
         "../dist/wikisearchfront.css"

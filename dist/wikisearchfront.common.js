@@ -10629,34 +10629,36 @@ function stringUtils_sanitize(string) {
 }
 
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"9de6a7d2-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/SearchInput.vue?vue&type=template&id=e6e3f082&
-var SearchInputvue_type_template_id_e6e3f082_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"wikisearch-search wikisearch--has-button",attrs:{"aria-disabled":"false","role":"search"}},[_c('div',{staticClass:"wikisearch-search__wrapper"},[_c('div',{ref:'syntax',staticClass:"wikisearch-syntax",domProps:{"innerHTML":_vm._s(_vm.highlightedTerm)}}),_c('wikisearch-input',{attrs:{"pending":_vm.$store.state.loading,"clearable":true,"start-icon":'search',"placeholder":_vm.$i18n('search')},on:{"input":_vm.onInput,"enter":_vm.search,"scroll":_vm.syncScroll,"clear":_vm.clearTerm},model:{value:(_vm.term),callback:function ($$v) {_vm.term=$$v},expression:"term"}})],1),_c('wikisearch-button',{attrs:{"label":_vm.$i18n('search'),"type":'progressive'},on:{"click":_vm.search}}),(_vm.hasInfo)?_c('wikisearch-tooltip',{scopedSlots:_vm._u([{key:"slot",fn:function(){return [_c('div',{domProps:{"innerHTML":_vm._s(_vm.highlightedInfo)}})]},proxy:true},{key:"button",fn:function(){return [_c('wikisearch-button',{attrs:{"icon":'info',"type":'icon'}})]},proxy:true}],null,false,2795427984)}):_vm._e()],1)}
-var SearchInputvue_type_template_id_e6e3f082_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"9de6a7d2-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/SearchInput.vue?vue&type=template&id=1925ce3c&
+var SearchInputvue_type_template_id_1925ce3c_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"wikisearch-search-panel"},[_c('div',{staticClass:"wikisearch-search wikisearch--has-button",attrs:{"aria-disabled":"false","role":"search"}},[_c('div',{staticClass:"wikisearch-search__wrapper"},[_c('div',{ref:'syntax',staticClass:"wikisearch-syntax",domProps:{"innerHTML":_vm._s(_vm.highlightedTerm)}}),_c('wikisearch-input',{attrs:{"pending":_vm.$store.state.loading,"clearable":true,"start-icon":'search',"placeholder":_vm.$i18n('search')},on:{"input":_vm.onInput,"enter":_vm.search,"scroll":_vm.syncScroll,"clear":_vm.clearTerm},model:{value:(_vm.term),callback:function ($$v) {_vm.term=$$v},expression:"term"}})],1),_c('wikisearch-button',{attrs:{"label":_vm.$i18n('search'),"type":'progressive'},on:{"click":_vm.search}}),(_vm.hasInfo)?_c('wikisearch-tooltip',{scopedSlots:_vm._u([{key:"slot",fn:function(){return [_c('div',{domProps:{"innerHTML":_vm._s(_vm.highlightedInfo)}})]},proxy:true},{key:"button",fn:function(){return [_c('wikisearch-button',{attrs:{"icon":'info',"type":'icon'}})]},proxy:true}],null,false,2795427984)}):_vm._e()],1),(_vm.savedSearchesUrl)?_c('saved-search-actions',{attrs:{"history-url":_vm.savedSearchesUrl}}):_vm._e()],1)}
+var SearchInputvue_type_template_id_1925ce3c_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/SearchInput.vue?vue&type=template&id=e6e3f082&
+// CONCATENATED MODULE: ./src/components/SearchInput.vue?vue&type=template&id=1925ce3c&
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"9de6a7d2-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/Input.vue?vue&type=template&id=2e547cd8&
-var Inputvue_type_template_id_2e547cd8_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"wikisearch-input",class:_vm.classes},[_c('input',_vm._b({ref:'input',class:{
-      'wikisearch-input__input': true,
-      'wikisearch-element--pending': _vm.pending,
-    },attrs:{"type":"text","tabindex":"0","aria-disabled":"false","readonly":this.$parent.$options.name === 'WikisearchDateInput'},domProps:{"value":_vm.computedValue},on:{"input":_vm.onInput,"keydown":[function($event){if(!$event.type.indexOf('key')&&_vm._k($event.keyCode,"down",40,$event.key,["Down","ArrowDown"])){ return null; }$event.preventDefault();$event.stopPropagation();return _vm.$emit( 'down' )},function($event){if(!$event.type.indexOf('key')&&_vm._k($event.keyCode,"up",38,$event.key,["Up","ArrowUp"])){ return null; }$event.preventDefault();$event.stopPropagation();return _vm.$emit( 'up' )}],"keyup":function($event){if(!$event.type.indexOf('key')&&_vm._k($event.keyCode,"enter",13,$event.key,"Enter")){ return null; }return _vm.$emit( 'enter' )},"scroll":function($event){return _vm.$emit( 'scroll' , _vm.$refs.input )},"focus":function($event){return _vm.$emit( 'focus' )},"blur":function($event){return _vm.$emit( 'blur' )},"click":function($event){return _vm.$emit( 'click' )}}},'input',_vm.$attrs,false)),(_vm.startIcon)?_c('wikisearch-icon',{staticClass:"wikisearch-input__start-icon",attrs:{"icon":_vm.startIcon}}):_vm._e(),_c('span',{on:{"click":_vm.onEndIconClick}},[(_vm.isClearable || _vm.endIcon)?_c('wikisearch-icon',{staticClass:"wikisearch-input__end-icon",attrs:{"tabindex":_vm.isClearable ? '-1' : '',"role":_vm.isClearable ? 'button' : '',"icon":_vm.endIcon || 'clear'}}):_vm._e()],1)],1)}
-var Inputvue_type_template_id_2e547cd8_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"9de6a7d2-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/SavedSearchActions.vue?vue&type=template&id=7442b99b&
+var SavedSearchActionsvue_type_template_id_7442b99b_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"d-flex flex-wrap align-items-center mt-2"},[_c('button',{staticClass:"btn btn-sm btn-outline-primary mr-2 mb-1",attrs:{"type":"button","disabled":!_vm.query || _vm.saving},on:{"click":_vm.saveCurrent}},[_vm._v(" "+_vm._s(_vm.$i18n('wikisearch-saved-queries-save').text())+" ")]),_c('a',{staticClass:"btn btn-sm btn-link mb-1",attrs:{"href":_vm.historyUrl}},[_vm._v(" "+_vm._s(_vm.$i18n('wikisearchsavedsearches').text())+" ")])])}
+var SavedSearchActionsvue_type_template_id_7442b99b_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./src/components/Input.vue?vue&type=template&id=2e547cd8&
+// CONCATENATED MODULE: ./src/components/SavedSearchActions.vue?vue&type=template&id=7442b99b&
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/es.number.constructor.js
 var es_number_constructor = __webpack_require__("a9e3");
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"9de6a7d2-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/Icon.vue?vue&type=template&id=91951cbc&
-var Iconvue_type_template_id_91951cbc_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('svg',_vm._b({staticClass:"wikisearch-icon",class:'wikisearch-icon--' + _vm.icon,attrs:{"fill":"none","xmlns":"http://www.w3.org/2000/svg","viewBox":_vm.viewBox}},'svg',_vm.$attrs,false),[_c('title',[_vm._v(" "+_vm._s(_vm.icon)+" ")]),_c('path',{attrs:{"fill":"currentColor","d":_vm.path}})])}
-var Iconvue_type_template_id_91951cbc_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/@vue/cli-plugin-babel/node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/SavedSearchActions.vue?vue&type=script&lang=js&
 
 
-// CONCATENATED MODULE: ./src/components/Icon.vue?vue&type=template&id=91951cbc&
 
-// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/@vue/cli-plugin-babel/node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/Icon.vue?vue&type=script&lang=js&
+
+
+
+
+
+
+
+
+
 //
 //
 //
@@ -10676,46 +10678,90 @@ var Iconvue_type_template_id_91951cbc_staticRenderFns = []
 //
 //
 //
-/* harmony default export */ var Iconvue_type_script_lang_js_ = ({
-  name: 'WikisearchIcon',
+
+/* global mw */
+/* harmony default export */ var SavedSearchActionsvue_type_script_lang_js_ = ({
+  name: 'SavedSearchActions',
   props: {
-    icon: {
+    historyUrl: {
       type: String,
-      default: ''
+      required: true
     }
   },
-  computed: {
-    path: function path() {
-      // eslint-disable max-len
-      var icons = {
-        close: 'M4.34 2.93 2.93 4.35l5.658 5.652L2.93 15.66l1.41 1.41 5.658-5.658 5.662 5.658 1.41-1.41L11.41 10l5.66-5.66-1.41-1.41L10 8.59 4.34 2.93z',
-        clear: 'M10 0a10 10 0 1010 10A10 10 0 0010 0zm5.66 14.24l-1.41 1.41L10 11.41l-4.24 4.25-1.42-1.42L8.59 10 4.34 5.76l1.42-1.42L10 8.59l4.24-4.24 1.41 1.41L11.41 10z',
-        search: 'M7.5 13c3.04 0 5.5-2.46 5.5-5.5S10.54 2 7.5 2 2 4.46 2 7.5 4.46 13 7.5 13zm4.55.46A7.432 7.432 0 017.5 15C3.36 15 0 11.64 0 7.5S3.36 0 7.5 0C11.64 0 15 3.36 15 7.5c0 1.71-.57 3.29-1.54 4.55l6.49 6.49-1.41 1.41-6.49-6.49z',
-        next: 'M7 1L5.6 2.5 13 10l-7.4 7.5L7 19l9-9z',
-        back: 'M4 10l9 9 1.4-1.5L7 10l7.4-7.5L13 1z',
-        down: 'M10.085 2.943L6.05 6.803l-3.947-3.86L1.05 3.996l5 5 5-5z',
-        up: 'M10.035 9.026L6 5.168 2.053 9.026 1 7.974l5-5 5 5z',
-        info: 'M9.5 16A6.61 6.61 0 013 9.5 6.61 6.61 0 019.5 3 6.61 6.61 0 0116 9.5 6.63 6.63 0 019.5 16zm0-14A7.5 7.5 0 1017 9.5 7.5 7.5 0 009.5 2zm.5 6v4.08h1V13H8.07v-.92H9V9H8V8zM9 6h1v1H9z',
-        settings: 'M3 4h3v2H3zm9 0h9v2h-9zM8 3h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm-5 8h9v2H3zm15 0h3v2h-3zm-4-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1zM3 18h6v2H3zm12 0h6v2h-6zm-4-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1z'
-      };
-      return icons[this.icon];
+  data: function data() {
+    return {
+      query: null,
+      saving: false,
+      timer: null,
+      lastRecorded: null
+    };
+  },
+  mounted: function mounted() {
+    mw.hook('wikisearchfrontent-pre-api-call').add(this.capture);
+  },
+  beforeDestroy: function beforeDestroy() {
+    clearTimeout(this.timer);
+    mw.hook('wikisearchfrontent-pre-api-call').remove(this.capture);
+  },
+  methods: {
+    capture: function capture(params) {
+      var _this = this;
+
+      if (params.meta !== 'WikiSearch') {
+        return;
+      }
+
+      var url = new URLSearchParams(window.location.search);
+      var filter = params.filter || '[]';
+      var term = (params.term || '').trim();
+      this.query = term || filter !== '[]' ? {
+        pageid: params.pageid,
+        term: term,
+        filter: filter,
+        displayterm: url.get('term') || term,
+        urlfilters: url.get('filters') || ''
+      } : null;
+      clearTimeout(this.timer);
+
+      if (this.query && !Number(params.from)) {
+        var query = this.query;
+        var key = JSON.stringify(query);
+        this.timer = setTimeout(function () {
+          if (key !== _this.lastRecorded) {
+            _this.save(query, false).done(function () {
+              _this.lastRecorded = key;
+            });
+          }
+        }, 600);
+      }
     },
-    viewBox: function viewBox() {
-      var icons = {
-        up: '0 0 12 12',
-        down: '0 0 12 12',
-        settings: '0 0 24 24',
-        default: '0 0 20 20'
-      };
-      return icons[this.icon] || icons.default;
+    save: function save(query, pinned) {
+      return new mw.Api().postWithToken('csrf', _objectSpread2(_objectSpread2({}, query), {}, {
+        action: 'wikisearchsavequery',
+        formatversion: 2,
+        saved: pinned ? 1 : 0
+      }));
+    },
+    saveCurrent: function saveCurrent() {
+      var _this2 = this;
+
+      this.saving = true;
+      this.save(this.query, true).then(function () {
+        mw.notify(_this2.$i18n('wikisearch-saved-queries-confirm').text(), {
+          type: 'success'
+        });
+      }, function () {
+        mw.notify(_this2.$i18n('wikisearch-saved-queries-error').text(), {
+          type: 'error'
+        });
+      }).always(function () {
+        _this2.saving = false;
+      });
     }
   }
 });
-// CONCATENATED MODULE: ./src/components/Icon.vue?vue&type=script&lang=js&
- /* harmony default export */ var components_Iconvue_type_script_lang_js_ = (Iconvue_type_script_lang_js_); 
-// EXTERNAL MODULE: ./src/components/Icon.vue?vue&type=style&index=0&lang=css&
-var Iconvue_type_style_index_0_lang_css_ = __webpack_require__("b3c6");
-
+// CONCATENATED MODULE: ./src/components/SavedSearchActions.vue?vue&type=script&lang=js&
+ /* harmony default export */ var components_SavedSearchActionsvue_type_script_lang_js_ = (SavedSearchActionsvue_type_script_lang_js_); 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
 /* globals __VUE_SSR_CONTEXT__ */
 
@@ -10815,6 +10861,103 @@ function normalizeComponent (
     options: options
   }
 }
+
+// CONCATENATED MODULE: ./src/components/SavedSearchActions.vue
+
+
+
+
+
+/* normalize component */
+
+var SavedSearchActions_component = normalizeComponent(
+  components_SavedSearchActionsvue_type_script_lang_js_,
+  SavedSearchActionsvue_type_template_id_7442b99b_render,
+  SavedSearchActionsvue_type_template_id_7442b99b_staticRenderFns,
+  false,
+  null,
+  null,
+  null
+  
+)
+
+/* harmony default export */ var SavedSearchActions = (SavedSearchActions_component.exports);
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"9de6a7d2-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/Input.vue?vue&type=template&id=2e547cd8&
+var Inputvue_type_template_id_2e547cd8_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"wikisearch-input",class:_vm.classes},[_c('input',_vm._b({ref:'input',class:{
+      'wikisearch-input__input': true,
+      'wikisearch-element--pending': _vm.pending,
+    },attrs:{"type":"text","tabindex":"0","aria-disabled":"false","readonly":this.$parent.$options.name === 'WikisearchDateInput'},domProps:{"value":_vm.computedValue},on:{"input":_vm.onInput,"keydown":[function($event){if(!$event.type.indexOf('key')&&_vm._k($event.keyCode,"down",40,$event.key,["Down","ArrowDown"])){ return null; }$event.preventDefault();$event.stopPropagation();return _vm.$emit( 'down' )},function($event){if(!$event.type.indexOf('key')&&_vm._k($event.keyCode,"up",38,$event.key,["Up","ArrowUp"])){ return null; }$event.preventDefault();$event.stopPropagation();return _vm.$emit( 'up' )}],"keyup":function($event){if(!$event.type.indexOf('key')&&_vm._k($event.keyCode,"enter",13,$event.key,"Enter")){ return null; }return _vm.$emit( 'enter' )},"scroll":function($event){return _vm.$emit( 'scroll' , _vm.$refs.input )},"focus":function($event){return _vm.$emit( 'focus' )},"blur":function($event){return _vm.$emit( 'blur' )},"click":function($event){return _vm.$emit( 'click' )}}},'input',_vm.$attrs,false)),(_vm.startIcon)?_c('wikisearch-icon',{staticClass:"wikisearch-input__start-icon",attrs:{"icon":_vm.startIcon}}):_vm._e(),_c('span',{on:{"click":_vm.onEndIconClick}},[(_vm.isClearable || _vm.endIcon)?_c('wikisearch-icon',{staticClass:"wikisearch-input__end-icon",attrs:{"tabindex":_vm.isClearable ? '-1' : '',"role":_vm.isClearable ? 'button' : '',"icon":_vm.endIcon || 'clear'}}):_vm._e()],1)],1)}
+var Inputvue_type_template_id_2e547cd8_staticRenderFns = []
+
+
+// CONCATENATED MODULE: ./src/components/Input.vue?vue&type=template&id=2e547cd8&
+
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js?{"cacheDirectory":"node_modules/.cache/vue-loader","cacheIdentifier":"9de6a7d2-vue-loader-template"}!./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/Icon.vue?vue&type=template&id=91951cbc&
+var Iconvue_type_template_id_91951cbc_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('svg',_vm._b({staticClass:"wikisearch-icon",class:'wikisearch-icon--' + _vm.icon,attrs:{"fill":"none","xmlns":"http://www.w3.org/2000/svg","viewBox":_vm.viewBox}},'svg',_vm.$attrs,false),[_c('title',[_vm._v(" "+_vm._s(_vm.icon)+" ")]),_c('path',{attrs:{"fill":"currentColor","d":_vm.path}})])}
+var Iconvue_type_template_id_91951cbc_staticRenderFns = []
+
+
+// CONCATENATED MODULE: ./src/components/Icon.vue?vue&type=template&id=91951cbc&
+
+// CONCATENATED MODULE: ./node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/@vue/cli-plugin-babel/node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/vue-loader/lib??vue-loader-options!./src/components/Icon.vue?vue&type=script&lang=js&
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+/* harmony default export */ var Iconvue_type_script_lang_js_ = ({
+  name: 'WikisearchIcon',
+  props: {
+    icon: {
+      type: String,
+      default: ''
+    }
+  },
+  computed: {
+    path: function path() {
+      // eslint-disable max-len
+      var icons = {
+        close: 'M4.34 2.93 2.93 4.35l5.658 5.652L2.93 15.66l1.41 1.41 5.658-5.658 5.662 5.658 1.41-1.41L11.41 10l5.66-5.66-1.41-1.41L10 8.59 4.34 2.93z',
+        clear: 'M10 0a10 10 0 1010 10A10 10 0 0010 0zm5.66 14.24l-1.41 1.41L10 11.41l-4.24 4.25-1.42-1.42L8.59 10 4.34 5.76l1.42-1.42L10 8.59l4.24-4.24 1.41 1.41L11.41 10z',
+        search: 'M7.5 13c3.04 0 5.5-2.46 5.5-5.5S10.54 2 7.5 2 2 4.46 2 7.5 4.46 13 7.5 13zm4.55.46A7.432 7.432 0 017.5 15C3.36 15 0 11.64 0 7.5S3.36 0 7.5 0C11.64 0 15 3.36 15 7.5c0 1.71-.57 3.29-1.54 4.55l6.49 6.49-1.41 1.41-6.49-6.49z',
+        next: 'M7 1L5.6 2.5 13 10l-7.4 7.5L7 19l9-9z',
+        back: 'M4 10l9 9 1.4-1.5L7 10l7.4-7.5L13 1z',
+        down: 'M10.085 2.943L6.05 6.803l-3.947-3.86L1.05 3.996l5 5 5-5z',
+        up: 'M10.035 9.026L6 5.168 2.053 9.026 1 7.974l5-5 5 5z',
+        info: 'M9.5 16A6.61 6.61 0 013 9.5 6.61 6.61 0 019.5 3 6.61 6.61 0 0116 9.5 6.63 6.63 0 019.5 16zm0-14A7.5 7.5 0 1017 9.5 7.5 7.5 0 009.5 2zm.5 6v4.08h1V13H8.07v-.92H9V9H8V8zM9 6h1v1H9z',
+        settings: 'M3 4h3v2H3zm9 0h9v2h-9zM8 3h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm-5 8h9v2H3zm15 0h3v2h-3zm-4-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1zM3 18h6v2H3zm12 0h6v2h-6zm-4-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1z'
+      };
+      return icons[this.icon];
+    },
+    viewBox: function viewBox() {
+      var icons = {
+        up: '0 0 12 12',
+        down: '0 0 12 12',
+        settings: '0 0 24 24',
+        default: '0 0 20 20'
+      };
+      return icons[this.icon] || icons.default;
+    }
+  }
+});
+// CONCATENATED MODULE: ./src/components/Icon.vue?vue&type=script&lang=js&
+ /* harmony default export */ var components_Iconvue_type_script_lang_js_ = (Iconvue_type_script_lang_js_); 
+// EXTERNAL MODULE: ./src/components/Icon.vue?vue&type=style&index=0&lang=css&
+var Iconvue_type_style_index_0_lang_css_ = __webpack_require__("b3c6");
 
 // CONCATENATED MODULE: ./src/components/Icon.vue
 
@@ -11184,6 +11327,13 @@ var Tooltip_component = normalizeComponent(
 //
 //
 //
+//
+//
+//
+//
+//
+//
+
 
 
 
@@ -11191,6 +11341,7 @@ var Tooltip_component = normalizeComponent(
 /* harmony default export */ var SearchInputvue_type_script_lang_js_ = ({
   name: 'SearchInput',
   components: {
+    SavedSearchActions: SavedSearchActions,
     WikisearchInput: Input,
     WikisearchButton: Button,
     WikisearchTooltip: Tooltip
@@ -11203,6 +11354,12 @@ var Tooltip_component = normalizeComponent(
     };
   },
   computed: {
+    savedSearchesUrl: function savedSearchesUrl() {
+      // eslint-disable-next-line no-undef
+      var savedSearchesUrl = mw.config.values.WikiSearchFront.savedSearchesUrl; // eslint-disable-next-line no-undef
+
+      return savedSearchesUrl && !mw.user.isAnon() ? savedSearchesUrl : null;
+    },
     hasInfo: function hasInfo() {
       // eslint-disable-next-line no-undef
       return mw.config.values.WikiSearchFront.config.settings.info;
@@ -11275,8 +11432,8 @@ var SearchInputvue_type_style_index_0_lang_css_ = __webpack_require__("635d");
 
 var SearchInput_component = normalizeComponent(
   components_SearchInputvue_type_script_lang_js_,
-  SearchInputvue_type_template_id_e6e3f082_render,
-  SearchInputvue_type_template_id_e6e3f082_staticRenderFns,
+  SearchInputvue_type_template_id_1925ce3c_render,
+  SearchInputvue_type_template_id_1925ce3c_staticRenderFns,
   false,
   null,
   null,

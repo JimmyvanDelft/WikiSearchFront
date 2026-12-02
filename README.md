@@ -19,3 +19,9 @@ See the help page for [using the WikiSearchFront extension](https://www.mediawik
 
 See  [LICENSE](https://gitlab.wikibase.nl/community/wssearchfront/-/blob/master/LICENSE).
 
+
+### Saved searches
+
+With the companion WikiSearch saved-search feature enabled, signed-in users
+can save searches and open their personal search history beneath the search bar.
+WikiSearch provides storage, access control, and optional Echo alerts.

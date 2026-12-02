@@ -63,11 +63,20 @@ class WikiSearchFrontHooks {
 			}
 		}
 
+		$frontendConfig = [ "config" => $searchConfig ];
+		$mainConfig = \MediaWiki\MediaWikiServices::getInstance()->getMainConfig();
+		if ( $mainConfig->has( 'WikiSearchEnableSavedSearches' ) &&
+			$mainConfig->get( 'WikiSearchEnableSavedSearches' )
+		) {
+			$frontendConfig['savedSearchesUrl'] =
+				\SpecialPage::getTitleFor( 'WikiSearchSavedSearches' )->getLocalURL();
+		}
+
 		if ( method_exists( \ParserOutput::class, 'setJsConfigVar' ) ) {
 			// MW 1.38+
-			$parser->getOutput()->setJsConfigVar( "WikiSearchFront", [ "config" => $searchConfig ] );
+			$parser->getOutput()->setJsConfigVar( "WikiSearchFront", $frontendConfig );
 		} else {
-			$parser->getOutput()->addJsConfigVars( "WikiSearchFront", [ "config" => $searchConfig ] );
+			$parser->getOutput()->addJsConfigVars( "WikiSearchFront", $frontendConfig );
 		}
 
 		$parser->getOutput()->addModules( ['ext.WikiSearchFront.module'] );
